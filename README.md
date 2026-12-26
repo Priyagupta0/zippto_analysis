@@ -8,9 +8,9 @@ End-to-end analytics submission for India AI Open — Round 2 (Data Analyst, Bui
 
 | Deliverable | Link | Status |
 | :--- | :--- | :--- |
-| **GitHub Repository** | `https://github.com/Priyagupta0/zippto_analysis` | Public |
-| **Live Streamlit Dashboard** | `https://zipptoanalysis-lwmhyarupurkjj76khmuzp.streamlit.app/` | Live Link |
-| **Executive Report & CFO Memo (PDF)** | `https://drive.google.com/file/d/1LRJ_HIlqSz9BZ4Dc083v26JsIyUNLGGQ/view?usp=drive_link` | PDF Drive Link |
+| **GitHub Repository** | [https://github.com/Priyagupta0/zippto_analysis](https://github.com/Priyagupta0/zippto_analysis) | Public |
+| **Live Streamlit Dashboard** | [https://zipptoanalysis-lwmhyarupurkjj76khmuzp.streamlit.app/](https://zipptoanalysis-lwmhyarupurkjj76khmuzp.streamlit.app/) | Live Link |
+| **Executive Report & CFO Memo (PDF)** | [https://drive.google.com/file/d/1LRJ_HIlqSz9BZ4Dc083v26JsIyUNLGGQ/view?usp=drive_link](https://drive.google.com/file/d/1LRJ_HIlqSz9BZ4Dc083v26JsIyUNLGGQ/view?usp=drive_link) | PDF Drive Link |
 
 ---
 
